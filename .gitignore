@@ -1,0 +1,31 @@
+# Integration test results
+test_results/
+test.log
+bin/lang-detector-service-test
+tests/railpack/
+
+# Build artifacts
+bin/
+*.test
+
+# Go build outputs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+coverage.out
+
+# Logs and environment
+*.log
+.env
+.env.*
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*~
+*.swp
+*.swo
